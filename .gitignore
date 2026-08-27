@@ -1,0 +1,5 @@
+# A library pins nothing: the lockfile belongs to the application that uses it.
+Gemfile.lock
+/vendor/
+/pkg/
+/.bundle/
